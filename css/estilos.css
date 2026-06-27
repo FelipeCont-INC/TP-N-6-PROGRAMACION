@@ -1,0 +1,134 @@
+/* Configuración base con tu nuevo color de fondo */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #102542; /* Tu color asignado */
+    color: #ffffff; /* Texto general en blanco para que contraste */
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.header-album {
+    background-color: #439ad4;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid #1a5b8c;
+}
+
+/* Sección de Sobres organizada */
+.seccion-sobres {
+    background-color: #1c355e; /* Un tono azul un poco más claro que el fondo */
+    border: 2px dashed #439ad4;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.sobre-contenedor {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.imagen-sobre {
+    width: 120px;
+    height: auto;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+}
+
+/* Cuadrícula estilo Álbum (Uso de Flexbox) */
+.cuadrice-figuritas {
+    background-color: #152e52; /* Fondo adaptado para la cuadrícula */
+    border: 2px solid #439ad4;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.album-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Tarjeta individual de cada espacio/figurita */
+.figurita-card {
+    background-color: #ffffff;
+    color: #333333; /* Texto oscuro adentro de la tarjeta para que se lea bien */
+    border: 1px solid #ddd;
+    padding: 12px;
+    width: 250px;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+    border-radius: 6px;
+}
+
+.imagen-figurita {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* Formateo de las etiquetas SPAN */
+.estado-nueva {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+.estado-legendaria {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+/* Listas del TP */
+.ficha-tecnica dt {
+    font-weight: bold;
+    color: #1a5b8c;
+    margin-top: 5px;
+}
+
+.ficha-tecnica dd {
+    margin-left: 0;
+    margin-bottom: 5px;
+}
+
+.lista-atributos {
+    list-style-type: square;
+    padding-left: 20px;
+    color: #555555;
+}
+
+.seccion-indice {
+    background-color: #1c355e;
+    border: 1px solid #439ad4;
+    padding: 20px;
+}
+
+.lista-indice {
+    padding-left: 20px;
+}
+
+/* Botón interactivo */
+.boton-pegar {
+    display: inline-block;
+    background-color: #439ad4;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Efecto hover interactivo */
+.boton-pegar:hover {
+    background-color: #1a5b8c;
+    font-size: 18px;
+}
